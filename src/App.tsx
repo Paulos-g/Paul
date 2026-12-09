@@ -6,10 +6,15 @@ import { FaEnvelope, FaDownload } from "react-icons/fa";
 import Med from "../Component/Media";
 import ScrollIndicator from "../Component/ScrollBar";
 import Hero from "../Component/ScrambledText";
-import { useEffect, useState } from "react";
-import { FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import { useEffect } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
+import { EffectCoverflow, Navigation, Pagination } from "swiper/modules";
+import { Swiper, SwiperSlide } from "swiper/react";
+import "swiper/css";
+import "swiper/css/effect-coverflow";
+import "swiper/css/navigation";
+import "swiper/css/pagination";
 import Profession from "../Component/MyProfession";
 import Skills from "../Component/Skills";
 import Image from "../Component/Image";
@@ -19,8 +24,6 @@ import Experience from "../Component/Experience";
 import ContactForm from "../Component/Form";
 import Footer from "../Component/Footer";
 function App() {
-  const [currentProjectIndex, setCurrentProjectIndex] = useState(0);
-
   useEffect(() => {
     AOS.init({
       duration: 1000,
@@ -116,48 +119,42 @@ function App() {
 
         <Skills />
       </div>
-      <section id="projects" aria-label="Featured projects">
+      <section
+        id="projects"
+        className="projects-section"
+        aria-label="Featured projects"
+      >
         <Hero text="Things I built" />
-        <div
-          className="project-carousel"
-          role="region"
-          aria-roledescription="carousel"
-          aria-label="Portfolio projects"
-        >
-          <Projects
-            key={projectsData[currentProjectIndex].id}
-            {...projectsData[currentProjectIndex]}
-          />
-          <div className="project-carousel-controls">
-            <button
-              type="button"
-              className="project-carousel-button"
-              aria-label="Previous project"
-              onClick={() =>
-                setCurrentProjectIndex(
-                  (index) =>
-                    (index - 1 + projectsData.length) % projectsData.length,
-                )
-              }
-            >
-              <FaChevronLeft aria-hidden="true" />
-            </button>
-            <span className="project-carousel-position" aria-live="polite">
-              Project {currentProjectIndex + 1} of {projectsData.length}
-            </span>
-            <button
-              type="button"
-              className="project-carousel-button"
-              aria-label="Next project"
-              onClick={() =>
-                setCurrentProjectIndex(
-                  (index) => (index + 1) % projectsData.length,
-                )
-              }
-            >
-              <FaChevronRight aria-hidden="true" />
-            </button>
-          </div>
+        <div className="project-carousel-viewport">
+          <Swiper
+            modules={[EffectCoverflow, Navigation, Pagination]}
+            effect="coverflow"
+            centeredSlides
+            grabCursor
+            slidesPerView="auto"
+            spaceBetween={-18}
+            loop={projectsData.length >= 3}
+            speed={700}
+            coverflowEffect={{
+              rotate: 35,
+              stretch: 0,
+              depth: 150,
+              modifier: 1,
+              slideShadows: true,
+            }}
+            navigation
+            pagination={{ clickable: true }}
+            className="project-carousel"
+            role="region"
+            aria-label="Portfolio projects"
+            aria-roledescription="carousel"
+          >
+            {projectsData.map((project) => (
+              <SwiperSlide className="project-carousel-slide" key={project.id}>
+                <Projects {...project} />
+              </SwiperSlide>
+            ))}
+          </Swiper>
         </div>
       </section>
       <div id="experience">
