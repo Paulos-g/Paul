@@ -1,5 +1,6 @@
 /* Global styles (pure CSS, Tailwind removed) */
 @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://api.fontshare.com/v2/css?f[]=satoshi@400,500,600,700,800&display=swap");
 
 @import "tailwindcss";
 
@@ -323,6 +324,39 @@ a {
 .card-right {
   display: flex;
   align-items: center;
+}
+.titles {
+  font-family: "Satoshi", sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  font-size: 30px;
+  color: #e2e8f0;
+}
+.headings {
+  font-family: "Space Grotesk", sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  color: #f1f5f9;
+  font-size: 40px;
+}
+.intro-description {
+  font-family: "Satoshi", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: 0.01em;
+  color: #94a3b8;
+}
+.name {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  background: linear-gradient(90deg, #60a5fa, #38bdf8, #a5b4fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.1;
 }
 
 .grade {
@@ -678,6 +712,12 @@ a {
   padding: clamp(1rem, 4vw, 2rem); /* scales padding on mobile */
   box-sizing: border-box;
 }
+.brand {
+  font-family: "Satoshi", sans-serif;
+  font-size: clamp(8rem, 5vw, 3rem);
+  font-weight: 700;
+}
+
 /* Project section styling */
 /* Matches the site's dark theme tokens: #0b1426 bg, #1a2942 border, #38bdf8 accent */
 

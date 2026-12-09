@@ -49,11 +49,9 @@ function App() {
           style={{ paddingTop: 48, paddingBottom: 48 }}
         >
           <div className="content">
-            <h1 style={{ fontSize: 36, fontWeight: 700, margin: 0 }}>
-              Bienvenue sur mon portfolio !.
-            </h1>
+            <h1 className="headings">Bienvenue sur mon portfolio !.</h1>
             <p style={{ fontSize: 18, color: "lightblue" }}>
-              Hey I am Paulos(Bebi)
+              Hey there I'm Bebi.
             </p>
             <TypeAnimation
               className="typewriter"
@@ -70,16 +68,16 @@ function App() {
               speed={50}
               repeat={Infinity}
             />
-            <p style={{ fontSize: 25 }} className="brand">
-              Fullstack Developer & Passionate in music
-            </p>
-            <p>
+            <p className="titles">Fullstack Developer & Passionate in music</p>
+            <p className="intro-description">
               {" "}
-              Hey there My name is Paulos Girmachew a computer <br /> science
-              student ant University of Gondar, also music addict🎵, <br /> I
-              enjoy Building Emmersive and highstandard products <br /> focusing
-              on impactfull and modern fullstack projects , using <br /> modern
-              tech stands i built fast and scalable web apps and <br />
+              Hey there My name is{" "}
+              <span className="name">Paulos Girmachew</span> a computer <br />{" "}
+              science student ant University of Gondar, also music addict🎵,{" "}
+              <br /> I enjoy Building Emmersive and highstandard products <br />{" "}
+              focusing on impactfull and modern fullstack projects , using{" "}
+              <br /> modern tech stands i built fast and scalable web apps and{" "}
+              <br />
               loves learning new techs.{" "}
             </p>
 
