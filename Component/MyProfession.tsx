@@ -94,7 +94,7 @@ function Profession() {
               <div className="card-left">
                 <h3 className="edu-degree">Intermediate Education</h3>
                 <p className="institution">
-                  St.Michael Scholls & Abugida Schools
+                  St.Michael Schools & Abugida Schools
                 </p>
                 <p className="timeline">2018 - 2022</p>
               </div>
@@ -108,7 +108,7 @@ function Profession() {
             >
               <div className="card-left">
                 <h3 className="edu-degree">Secondary Schooling</h3>
-                <p className="institution">St michael Schools</p>
+                <p className="institution">St Michael Schools</p>
                 <p className="timeline">2020</p>
               </div>
               <div className="card-right"></div>
