@@ -43,7 +43,7 @@ function Projects({
     );
 
   return (
-    <article className="projects">
+    <article className="projects portfolio-card">
       <div className="project-image-container">
         <img src={imageUrl[0]} alt={alt} loading="lazy" decoding="async" />
         <span className="project-card-index">

@@ -72,7 +72,7 @@ function ExperienceCard({ experience, index }: ExperienceCardProps) {
 
   return (
     <div
-      className="rounded-xl border border-slate-700 bg-[#182231] p-6 shadow-lg md:mx-10"
+      className="experience-card rounded-xl border border-slate-700 bg-[#182231] p-6 shadow-lg md:mx-10"
       data-aos={animation}
       data-aos-duration="900"
       data-aos-delay={index * 200}
@@ -138,7 +138,7 @@ function CertificationCard({
 }) {
   return (
     <article
-      className="rounded-xl border border-slate-700 bg-[#182231] p-6 shadow-lg"
+      className="certification-card rounded-xl border border-slate-700 bg-[#182231] p-6 shadow-lg"
       data-aos="fade-up"
       data-aos-duration="900"
       data-aos-delay={index * 150}
@@ -177,7 +177,7 @@ function CertificationCard({
 
 function Experience() {
   return (
-    <section className="min-h-screen bg-[#0f1726] px-6 py-20 text-white">
+    <section className="experience-section min-h-screen bg-[#0f1726] px-6 py-20 text-white">
       <h2
         className="mb-20 text-center text-4xl font-bold text-sky-500"
         data-aos="fade-up"

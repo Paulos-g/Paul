@@ -15,7 +15,7 @@ function Profession() {
   return (
     <div className="portfolio-container">
       <div className="content-layout">
-        <div className="profile-card">
+        <div className="profile-card portfolio-card">
           <p className="bio-text">
             I am a developer who works on making software systems that can grow
             and make a difference. I have worked on both full-stack development
@@ -74,7 +74,7 @@ function Profession() {
 
           <div className="education-list">
             <div
-              className="education-card "
+              className="education-card portfolio-card"
               data-aos="fade-up"
               data-aos-delay="100"
             >
@@ -87,7 +87,7 @@ function Profession() {
             </div>
 
             <div
-              className="education-card"
+              className="education-card portfolio-card"
               data-aos="fade-up"
               data-aos-delay="300"
             >
@@ -102,7 +102,7 @@ function Profession() {
             </div>
 
             <div
-              className="education-card"
+              className="education-card portfolio-card"
               data-aos="fade-up"
               data-aos-delay="500"
             >

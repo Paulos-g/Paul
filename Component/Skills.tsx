@@ -171,7 +171,7 @@ function Skills() {
         {filteredSkills.map((skill, index) => (
           <div
             key={skill.id}
-            className="language-card"
+            className="language-card portfolio-card"
             data-aos="fade-up"
             data-aos-delay={index * 150}
             data-aos-duration="700"
