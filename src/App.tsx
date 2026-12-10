@@ -217,6 +217,21 @@ function App() {
               loves learning new techs.
             </p>
 
+            <ul className="hero-stats" aria-label="Portfolio highlights">
+              <li className="hero-stat">
+                <strong className="hero-stat-value">1+</strong>
+                <span className="hero-stat-label">Year Experience</span>
+              </li>
+              <li className="hero-stat">
+                <strong className="hero-stat-value">500+</strong>
+                <span className="hero-stat-label">Commits</span>
+              </li>
+              <li className="hero-stat">
+                <strong className="hero-stat-value">3</strong>
+                <span className="hero-stat-label">Projects Delivered</span>
+              </li>
+            </ul>
+
             <div className="hero-actions">
               <a className="hero-button hero-button-primary" href="#contact">
                 <FaEnvelope aria-hidden="true" />
