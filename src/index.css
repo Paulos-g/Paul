@@ -795,9 +795,12 @@ a {
 
 .project-image-container {
   position: relative;
-  flex: 0 0 38%;
+  display: grid;
+  flex: 0 0 60%;
+  align-self: center;
+  aspect-ratio: 16 / 9;
   overflow: hidden;
-  height: auto;
+  place-items: center;
   background: #0b1120;
 }
 
@@ -813,7 +816,7 @@ a {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform 650ms ease;
 }
 
@@ -1077,7 +1080,10 @@ a {
   }
 
   .project-image-container {
-    flex: 0 0 165px;
+    width: 100%;
+    flex: 0 0 auto;
+    align-self: stretch;
+    aspect-ratio: 16 / 9;
   }
 
   .project-carousel .swiper-button-prev,

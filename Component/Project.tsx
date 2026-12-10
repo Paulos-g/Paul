@@ -9,7 +9,7 @@ interface ProjectProps {
   list: string[];
   id: number;
   icon: ReactNode[];
-  projectUrl: string;
+  projectUrl?: string;
   githubUrl?: string;
 }
 
@@ -85,15 +85,17 @@ function Projects({
               <FaArrowUpRightFromSquare aria-hidden="true" />
             </a>
           )}
-          <a
-            className="project-action-button project-demo-button"
-            href={projectUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <span>Live demo</span>
-            <FaArrowUpRightFromSquare aria-hidden="true" />
-          </a>
+          {projectUrl && (
+            <a
+              className="project-action-button project-demo-button"
+              href={projectUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Live demo</span>
+              <FaArrowUpRightFromSquare aria-hidden="true" />
+            </a>
+          )}
         </div>
       </div>
     </article>
